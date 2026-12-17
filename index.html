@@ -24,6 +24,7 @@
 <h1>Lab for Healthcare Engineering</h1>
 <p class="lede">An open, student-driven group at UMBC studying how artificial intelligence can improve care for patients and providers, and how to use it responsibly.</p>
 <div class="btns"><a class="btn p" href="#publications">Browse publications</a><a class="btn s" href="https://www.linkedin.com/groups/42837446/">Join on LinkedIn</a></div>
+<p class="sister">Sister website: <a href="https://maliyusuf.github.io/philosophicalthought/">Philosophical Thought from Around the World</a></p>
 </div>
 <svg viewBox="0 0 640 400" role="img" aria-label="A heartbeat trace that turns into a neural network whose four outputs are the lab's four teams">
 <defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path class="gl" d="M20 0H0V20" fill="none"/></pattern></defs>
@@ -165,8 +166,9 @@ const res=[
  ['Courses and AI pages','Graduate course sites, short courses on AI, and the textbooks used to teach them.','courses.html'],
  ['Degrees of interest at UMBC','UMBC graduate programs in data science and artificial intelligence.','degrees.html'],
  ['Posters and other work','Printable posters, such as The Mathematics of LLMs.','posters.html'],
- ['About the director','Education, appointments and professional activities.','about.html']];
-$('reslist').innerHTML=res.map(([b,s,u])=>`<a href="${u}"><b>${b}</b><span>${s}</span></a>`).join('');
+ ['About the director','Education, appointments and professional activities.','about.html'],
+ ['Philosophical Thought from Around the World','Our sister website: video summaries, infographics and posters on philosophy and history.','https://maliyusuf.github.io/philosophicalthought/']];
+$('reslist').innerHTML=res.map(([b,s,u])=>`<a${/^https/.test(u)?' class="sis"':''} href="${u}"><b>${b}</b><span>${s}</span></a>`).join('');
 }
 </script>
 </body>
