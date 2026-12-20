@@ -211,7 +211,7 @@ ul.links em{font-style:normal;font-size:13.5px;color:var(--acc);font-weight:600;
 @media(max-width:560px){.courses li{grid-template-columns:1fr;gap:2px}}
 /* poster */
 .poster{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:40px;align-items:center}
-.poster svg{width:100%;height:auto;border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.poster svg,.poster img{display:block;width:100%;height:auto;border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
 @media(max-width:720px){.poster{grid-template-columns:1fr}}
 
 .skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 12px;z-index:10}.skip:focus{left:8px}
