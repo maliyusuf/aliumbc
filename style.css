@@ -229,3 +229,5 @@ ul.links em{font-style:normal;font-size:13.5px;color:var(--acc);font-weight:600;
 .portrait{display:block;width:100%;max-width:340px;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:8px;margin:0 0 20px}
 .row.two-c{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}
 @media(max-width:640px){.row.two-c{grid-template-columns:1fr}}
+/* archived courses */
+h3.subj{margin:34px 0 10px}
