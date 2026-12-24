@@ -22,6 +22,5 @@ Plain HTML and CSS, with no build step. The design is fixed in one file
 ## Publish on GitHub Pages
 1. Copy every file in this folder into the repository that serves your
    github.io site, replacing the old files.
-2. Keep `PrintMedia.htm` from the old site, because about.html links to it.
-3. Commit and push. In the repository's Settings > Pages, the source should be
+2. Commit and push. In the repository's Settings > Pages, the source should be
    the branch and folder that holds index.html.
