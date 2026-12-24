@@ -7,7 +7,7 @@ Plain HTML and CSS, with no build step. The design is fixed in one file
 
 | To change... | Edit | How |
 |---|---|---|
-| Publications, theses, teams on the home page | `lab-data.js` | Copy a line, paste it, change the text. The page sorts, counts and draws the charts itself. |
+| Publications and theses (`publications.html`), teams on the home page | `lab-data.js` | Copy a line, paste it, change the text. The page sorts, counts and draws the charts itself. |
 | Workshops, courses, datasets, degrees, about | that page's `.html` | Copy an existing card or list item (`<li>…</li>`, `<article class="wcard">…</article>`) and change the text. |
 | "Last updated" date | top of the page's `.html` | Search for "Last updated". |
 | Colours | top of `style.css`, the "DESIGN SETTINGS" block | Change one value; every page follows. `--brand` is the menu bar, `--b-bg` the light blue banners. |
