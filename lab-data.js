@@ -1,6 +1,7 @@
 /* ==========================================================
-   LAB HOME PAGE CONTENT. Edit this file to update the home page;
-   the design (style.css) and the page (index.html) never need to change.
+   LAB CONTENT. Edit this file to update the teams and totals on the home page
+   (index.html) and the lists on the Publications & theses page (publications.html);
+   the design (style.css) and the pages themselves never need to change.
 
    TEAMS: n = team number, t = short title, d = one-line description, m = members.
    PUBLICATIONS (DATA.p), one per line, newest anywhere (the page sorts by year):
