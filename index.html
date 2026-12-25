@@ -108,7 +108,7 @@ $('teamlist').innerHTML=teams.map(t=>`<article class="team"><span class="n">${t.
 }
 
 const P=DATA.p,T=DATA.t;
-$('figs').innerHTML=[[P.length,'publications, talks and posters since '+Math.min(...P.map(p=>p.y||9999))],[T.length,'theses and projects supervised'],[teams.length,'active student teams'],[4,'universities represented']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+$('figs').innerHTML=[[P.length,'publications, talks and posters since '+Math.min(...P.map(p=>p.y||9999))],[T.length+DATA.ug.length,'theses and projects supervised'],[teams.length,'active student teams'],[4,'universities represented']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
 
 const res=[
  ['Healthcare datasets','Curated lists of healthcare AI datasets and GitHub repositories to start a project from.','datasets.html'],

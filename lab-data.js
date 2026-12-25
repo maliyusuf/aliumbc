@@ -9,9 +9,11 @@
      k = "Journal" | "Paper" (conference) | "Presentation" | "Poster" |
          "Book" | "Other" | "Submitted" (submitted or in preparation),
      aw = award text or "", u = link or "".
-   THESES (DATA.t), one per line, newest first; same-term entries together:
+   GRADUATE THESES (DATA.t), one per line, newest first; same-term entries together:
      a = students, t = title, s = term such as "Spring 2027",
      i = institution ("UMBC"), c = co-supervisor or "".
+   UNDERGRADUATE THESES (DATA.ug), one per line, newest first; same year and institution together:
+     a = students, t = title, s = year, i = institution or "", n = note or "".
    Copy an existing line, paste it where you want it, and change the text.
    ========================================================== */
 const TEAMS=[
@@ -22,7 +24,7 @@ const TEAMS=[
 
 const DATA={
 p:[
-  {"a": "H R Manyam and M A Yousuf", "t": "A Study of the Robustness of Age-and-Profession Prompt Following Across Three Text-to-Image Generators", "v": "full paper submitted to ACM International Conference on Trustworthy and Responsible AI and Computing Systems, June 21-24, 2027", "y": 0, "k": "Submitted", "aw": "", "u": ""},
+  {"a": "H R Manyam and M A Yousuf", "t": "A Study of the Robustness of Age-and-Profession Prompt Following Across Three Text-to-Image Generators", "v": "full paper submitted to the ACM Conference on Trustworthy and Responsible AI and Computing Systems, March 7-9, 2027, Washington, DC", "y": 0, "k": "Submitted", "aw": "", "u": ""},
   {"a": "A Sha and M A Yousuf", "t": "A Comparison of Conventional Time Series Forecasting Models Against GPT-Based Architectures", "v": "to be submitted for publication", "y": 0, "k": "Submitted", "aw": "", "u": ""},
   {"a": "D Bai, D R Pabbathi, K Kanike, R Ras, H M Urbina, and M A Yousuf", "t": "Does Generative AI Know When to Stop? Evaluating Abstention Under Progressive Information Ablation in Clinical Vignettes", "v": "to be submitted", "y": 0, "k": "Submitted", "aw": "", "u": ""},
   {"a": "A Sha and M A Yousuf", "t": "Does Disclosure Channel Matter? An Artificial Intelligence Pipeline for Testing SEC Filings, Press Releases, and News Coverage in Bank Mergers and Acquisitions Deals", "v": "Presented at IEEE Baltimore Technical and Professional Development Colloquium, November 7, 2026", "y": 2026, "k": "Presentation", "aw": "", "u": "https://site.ieee.org/baltimore/technical-colloquium-landing-page/poster-and-demo-presentations/"},
@@ -58,8 +60,8 @@ p:[
   {"a": "B Asiyanbola and M A Yousuf", "t": "Can Postoperative geometric changes help to explain pancreatic leaks in pancreaticoduodenectomy?", "v": "Presented at the 15th International Hepato-Pancreato Biliary Association’s (IHPBA) World Congress, New York, March 30-April 2, 2022", "y": 2022, "k": "Presentation", "aw": "", "u": "https://www.hpbonline.org/article/S1365-182X(22)01065-6/fulltext"},
   {"a": "A Ali, J Suon, and M A Yousuf", "t": "A Study of Localization Methods to Help Elderly Patients in their Home Environments", "v": "presented at the 2020 IEEE Integrated STEM Education Conference (ISEC), Princeton, NJ", "y": 2020, "k": "Presentation", "aw": "", "u": ""},
   {"a": "A Ali, H Ali, and M A Yousuf", "t": "Simple Image Processing in Excel", "v": "presented at the 2019 IEEE Integrated STEM Education Conference (ISEC), March 16, Princeton, NJ", "y": 2019, "k": "Presentation", "aw": "", "u": ""},
-  {"a": "M A Yousuf and I Woiciechowski", "t": "Equations that changed the world", "v": "submitted to NCTM 2019, San Diego", "y": 2019, "k": "Submitted", "aw": "", "u": ""},
-  {"a": "M A Yousuf", "t": "Physics of Sports and a Tale of Two Olympians", "v": "submitted to NSTA 2019, St. Louis", "y": 2019, "k": "Submitted", "aw": "", "u": ""},
+  {"a": "M A Yousuf and I Woiciechowski", "t": "Equations that changed the world", "v": "presented at NCTM 2019, San Diego", "y": 2019, "k": "Presentation", "aw": "", "u": ""},
+  {"a": "M A Yousuf", "t": "Physics of Sports and a Tale of Two Olympians", "v": "presented at NSTA 2019, St. Louis", "y": 2019, "k": "Presentation", "aw": "", "u": ""},
   {"a": "M A Yousuf and Laura Saxton", "t": "STEAMy Spreadsheets", "v": "NSTA Regional Baltimore, October 5–7, 2017", "y": 2017, "k": "Presentation", "aw": "", "u": ""},
   {"a": "M A Yousuf, R Villastrigo, and I Woiciechowski", "t": "Developing the Postulates of Special Relativity in Group Discussions", "v": "NSTA Los Angeles, April 2017", "y": 2017, "k": "Presentation", "aw": "", "u": ""},
   {"a": "M A Yousuf and R Haugh", "t": "The Poetry of Science and the Science of Poetry", "v": "NAGC Florida, Nov 3-6, 2016", "y": 2016, "k": "Presentation", "aw": "", "u": ""},
@@ -216,4 +218,40 @@ t:[
   {"a": "V N B Torres", "t": "Modelo Modificado del Manipulador de la Universidad de Maryland", "s": "2003", "i": "Tec de Morelia, Mexico", "c": ""},
   {"a": "G G Arreguín", "t": "Análisis de Trayectorias Libres de Colisiones para un Manipulador Paralelo de 3 GDL", "s": "2002", "i": "Tec de Morelia, Mexico", "c": ""},
   {"a": "F C Ricardo", "t": "Comparación de los Espacios de Trabajo de los Manipuladores Serie y Paralelo con los Mismos Grados de Libertad", "s": "2002", "i": "Tec de Morelia, Mexico", "c": ""}
+],
+ug:[
+  {"a": "B Hura", "t": "Treatment of Lung Tumors Using CyberKnife Robotic System", "s": "July 2012", "i": "Karakoram International University, Pakistan", "n": ""},
+  {"a": "M H Zaidi", "t": "Tracking of Tumors in CyberKnife Radiotherapy", "s": "July 2012", "i": "Karakoram International University, Pakistan", "n": ""},
+  {"a": "N Muhammad", "t": "A Study of the Radiation Dose Coverage in Robotic Radiotherapy", "s": "July 2012", "i": "Karakoram International University, Pakistan", "n": ""},
+  {"a": "N Ahmad", "t": "Radiosurgery of Spinal Cancer using CyberKnife", "s": "July 2012", "i": "Karakoram International University, Pakistan", "n": ""},
+  {"a": "M Nisar", "t": "Radiative Treatment and Localization of Thoracic Tumors", "s": "July 2012", "i": "Karakoram International University, Pakistan", "n": ""},
+  {"a": "Noorida", "t": "MRI Guided Tumor Tracking in Cancer Radiotherapy", "s": "July 2012", "i": "Karakoram International University, Pakistan", "n": ""},
+  {"a": "S Ahsan", "t": "Magnetic Resonance Imaging for Lung Cancer Detection", "s": "July 2012", "i": "Karakoram International University, Pakistan", "n": ""},
+  {"a": "T Fida", "t": "MRI in the Imaging of Nasopharyngeal Cancer", "s": "July 2012", "i": "Karakoram International University, Pakistan", "n": ""},
+  {"a": "Z Akbar", "t": "Segmentation of Bones in MRI and CT Images", "s": "July 2012", "i": "Karakoram International University, Pakistan", "n": ""},
+  {"a": "F Jabeen", "t": "MRI and its clinical applications", "s": "July 2012", "i": "Karakoram International University, Pakistan", "n": ""},
+  {"a": "A J S Lopez", "t": "A Study of MEMS – Micro Electro Mechanical Systems", "s": "2007", "i": "Tec de Monterrey, Santa Fe Campus, Mexico", "n": ""},
+  {"a": "J C Pérez and M R Esquivel", "t": "Mechanical Construction of a Cartesian Robot with One Degree of Freedom", "s": "2007", "i": "Tec de Monterrey, Santa Fe Campus, Mexico", "n": ""},
+  {"a": "G O Mejia", "t": "Boe-Bots and Table Football", "s": "2007", "i": "Tec de Monterrey, Santa Fe Campus, Mexico", "n": ""},
+  {"a": "N Turkia", "t": "Developing the Electrical Control System for the Ford Mustang - Alison", "s": "2007", "i": "Tec de Monterrey, Santa Fe Campus, Mexico", "n": ""},
+  {"a": "A R Vargas", "t": "Automatic Car Loading and Unloading System", "s": "2007", "i": "Tec de Monterrey, Santa Fe Campus, Mexico", "n": ""},
+  {"a": "J P M Esponda", "t": "Design and Construction of a Rope Climbing Robot", "s": "2007", "i": "", "n": "Published in the 10th International Conference on Climbing and Walking Robots, 16-18 July 2007, Singapore"},
+  {"a": "M O Andrade", "t": "Predicting Blood Pressure Using Neural Nets", "s": "2002", "i": "Tec de Morelia, Mexico", "n": ""},
+  {"a": "C L F Prado", "t": "A report on the applications of genetic algorithms", "s": "2002", "i": "Tec de Morelia, Mexico", "n": ""},
+  {"a": "A Calderon", "t": "A comparative study of freeware/shareware neural network tools available on DOS / Windows platform, with some representative applications", "s": "2002", "i": "Tec de Morelia, Mexico", "n": ""},
+  {"a": "J Aguirre", "t": "A study of recent trends in Artificial Life / Digital Biology", "s": "2002", "i": "Tec de Morelia, Mexico", "n": ""},
+  {"a": "A C Fernandez", "t": "A report on the financial applications of neural networks with explanations of techniques used", "s": "2002", "i": "Tec de Morelia, Mexico", "n": ""},
+  {"a": "M E S Orozoco", "t": "Neural network based prediction of diabetes", "s": "2002", "i": "Tec de Morelia, Mexico", "n": ""},
+  {"a": "D Corona", "t": "Use of Neural networks and genetic algorithms in weather forecasting", "s": "2002", "i": "Tec de Morelia, Mexico", "n": ""},
+  {"a": "N A Zeeshan and S Momin", "t": "To understand and predict musical preferences of human listeners using neural nets", "s": "2000", "i": "Hamdard Institute of Information Technology and KASBIT", "n": ""},
+  {"a": "S Abbasi", "t": "Neural nets based face recognition system", "s": "1999", "i": "Hamdard Institute of Information Technology", "n": ""},
+  {"a": "N Zai", "t": "Diabetes Prediction in Pima Indians", "s": "1999", "i": "Hamdard Institute of Information Technology", "n": ""},
+  {"a": "M Nazim", "t": "Loan Approval", "s": "1999", "i": "Asian Institute of Management", "n": ""},
+  {"a": "S Ahmer", "t": "Prototype neural network-based semiconductor curing furnace controller", "s": "1999", "i": "Asian Institute of Management", "n": ""},
+  {"a": "F Rizvi", "t": "A study in the possible use of neural nets in the ‘Hypothesis testing’ process", "s": "1999", "i": "Asian Institute of Management", "n": ""},
+  {"a": "J. Farooqi", "t": "Neural Nets in Semiconductor Etch Process – a case study", "s": "1999", "i": "Asian Institute of Management", "n": ""},
+  {"a": "K Khalid", "t": "Economic forecasting (World Bank – basic indicators) using neural nets", "s": "1999", "i": "Hamdard Institute of Information Technology", "n": ""},
+  {"a": "N A Zeeshan", "t": "Financial forecasting (S&P 500 index) using neural nets", "s": "1999", "i": "Hamdard Institute of Information Technology", "n": ""},
+  {"a": "R Ahmed", "t": "Signature verification using neural nets", "s": "1999", "i": "Hamdard Institute of Information Technology", "n": ""},
+  {"a": "S S Hussain", "t": "Bankruptcy prediction using neural nets", "s": "1999", "i": "Hamdard Institute of Information Technology", "n": ""}
 ]};
