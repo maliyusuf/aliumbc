@@ -108,7 +108,7 @@ ol.pubs{list-style:none;margin:0;padding:0;display:grid;gap:18px}
 .pub .v{font-size:15px;color:var(--mute);font-style:italic}
 .tag{display:inline-block;font:700 12.5px "Source Sans 3";padding:2px 9px;border-radius:4px;margin-right:8px;vertical-align:2px;background:var(--alt);color:var(--teal2)}
 .tag.Poster{background:light-dark(#fde9e4,#3a1f19);color:var(--acc)}
-.tag.Paper{background:var(--teal2);color:var(--bg)}
+.tag.Paper,.tag.Journal{background:var(--teal2);color:var(--bg)}
 .tag.Submitted{background:transparent;border:1px dashed var(--mute);color:var(--mute)}
 .award{display:inline-block;margin-top:4px;font-size:14.5px;font-weight:600;color:var(--acc)}
 /* theses */
