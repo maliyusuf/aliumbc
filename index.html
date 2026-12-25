@@ -81,7 +81,7 @@
 <div><h2>Want to take part?</h2><p>Students in the director's courses, and anyone who wants to do real work on AI in healthcare, are welcome. Start by joining the lab's LinkedIn group.</p></div>
 <a class="btn p" href="https://www.linkedin.com/groups/42837446/">Join the LinkedIn group</a>
 </div></section>
-<p class="w upd">Last updated December 24, 2026</p>
+<p class="w upd">Last updated December 25, 2026</p>
 </main>
 <footer><div class="w">
 <span>Laboratory for Healthcare Engineering · UMBC</span>
@@ -108,7 +108,7 @@ $('teamlist').innerHTML=teams.map(t=>`<article class="team"><span class="n">${t.
 }
 
 const P=DATA.p,T=DATA.t;
-$('figs').innerHTML=[[P.length,'papers, talks and posters since 2023'],[T.length,'theses and projects supervised'],[teams.length,'active student teams'],[4,'universities represented']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+$('figs').innerHTML=[[P.length,'publications, talks and posters since '+Math.min(...P.map(p=>p.y||9999))],[T.length+DATA.ug.length,'theses and projects supervised'],[teams.length,'active student teams'],[4,'universities represented']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
 
 const res=[
  ['Healthcare datasets','Curated lists of healthcare AI datasets and GitHub repositories to start a project from.','datasets.html'],
